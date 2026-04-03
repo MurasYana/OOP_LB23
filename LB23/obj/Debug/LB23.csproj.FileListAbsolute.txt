@@ -1,0 +1,11 @@
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\bin\Debug\LB23.exe.config
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\bin\Debug\LB23.exe
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\bin\Debug\LB23.pdb
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.csproj.AssemblyReference.cache
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.Form1.resources
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.Properties.Resources.resources
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.csproj.GenerateResource.cache
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.csproj.CoreCompileInputs.cache
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.exe
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.pdb
+D:\Навчання\2 курс\2 семестр\ООП\LB23\LB23\obj\Debug\LB23.exe.config
